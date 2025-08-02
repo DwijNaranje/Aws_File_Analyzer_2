@@ -1,0 +1,23 @@
+Company Name,Country,OCR/Text Reading,Object Detection,Face Recognition,Navigation Alerts,Offline Support,Voice Commands,Emergency/SOS,# Users (approx),Price (INR),Funding (USD),Patents (count),Distribution Channels
+Envision,Netherlands,Yes,Yes,Yes,Basic,Yes,Yes,No,150000,150000,10M,5,Online direct, Optician/Partners
+OrCam (MyEye),Israel,Yes,Yes,Yes,No,Yes,Yes,No,50000,250000,130M,50,Resellers, Low-vision clinics
+NuEyes,USA,Yes,Yes,No,No,Yes,Yes,No,200000,200000,Unknown,20,Direct, distribution partners
+IrisVision,USA,Yes,Yes,No,No,Yes,No,No,180000,180000,5M,15,Optical stores, clinics
+Aira,USA,No,Yes,No,Yes,Yes,Yes,Yes,Unknown,120000,50M,10,Subscription via mobile app
+eSight,Canada,Yes,Yes,No,No,Yes,Yes,Yes,45000,250000,90M,40,Medical distributors
+Meta (Ray‑Ban Meta),USA,Partial,Yes,Yes,Limited,No,Yes,No,60000,35000,1B,60,Optics/retail, Meta store
+Google Glass Ent.,USA,Partial,Yes,Yes,Limited,No,Yes,No,40000,30000,250M,30,Enterprise resellers
+Vuzix,USA,No,Yes,No,Limited,No,Yes,No,95000,120000,50M,25,Industrial distributors
+Spark Spectacles (Snap),USA,No,Yes,No,No,No,Yes,No,110000,15000,120M,15,Online, Snap retail
+North (Google),Canada,Yes,Yes,No,Limited,Yes,Yes,No,20000,20000,25M,10,Online only
+Mojo Vision,USA,Yes,Yes,No,Pilot,No,Yes,No,NA,NA,100M,20,Future pilots
+Lumen,Belgium,Yes,Yes,No,No,Yes,Yes,No,80000,80000,10M,8,Optical partners
+Oxsight,UK,Yes,Yes,No,No,Yes,No,No,30000,150000,3M,5,NGO partners
+XRAI Glass,USA,Yes,Yes,Yes,Yes,Yes,Yes,Yes,25000,200000,20M,12,Direct/Clinics
+ThirdEye Gen,USA,Yes,Yes,Yes,Yes,Yes,Yes,Yes,60000,180000,15M,18,Enterprise/global distributors
+SHG Technologies,India,Yes,Yes,Yes,Yes,Yes,Yes,Yes,10000,25000,0.5M,2,Direct, NGOs
+Driisti (Achala),India,Yes,Yes,Yes,Yes,Yes,Yes,Yes,30000,30000,1M,3,Low-Vision centers
+Jyoti AI (Torchit),India,Yes,Yes,Yes,Limited,Yes,Yes,Yes,40000,40000,0.2M,1,Direct online
+Sedris Vision,India,Yes,Yes,Yes,Yes,Yes,Yes,Yes,NA,35000,0.1M,1,Pilots, NGOs
+Oculosense,India,Yes,Yes,Yes,No,Yes,Yes,Yes,NA,30000,0.1M,1,NGOs, pilots
+IIT Delhi DRISHTI,India,Yes,No,Yes,No,Yes,Yes,No,NA,15000,Grant-funded,1,Academic distribution

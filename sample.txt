@@ -1,0 +1,1 @@
+AWS is powerful. AWS Lambda is event-driven. AWS S3 is an object store. Python and AWS are best friends.

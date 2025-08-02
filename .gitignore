@@ -1,0 +1,17 @@
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+
+# Lambda package
+*.zip
+
+# Terraform generated files
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+# System files
+.DS_Store
+
+# Python dependencies (optional)
+*.egg-info/
